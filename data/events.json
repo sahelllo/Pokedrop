@@ -2,6 +2,16 @@
   "events": [
     {
       "art": "preis_gefallen",
+      "sku": "jubilaeum-30",
+      "produkt": "30 Jahre Pokémon — Jubiläums-Set",
+      "shop": "Gate to the Games",
+      "preis": 0.49,
+      "vorher": 6.89,
+      "url": "https://www.gate-to-the-games.de/pokemon-30-jahre",
+      "zeit": "2026-12-03T18:21:54.531Z"
+    },
+    {
+      "art": "preis_gefallen",
       "sku": "disc-shopify-www-cardstore-at-15257336283480",
       "produkt": "Pokémon - Mega-Entwicklung Booster (DE)",
       "shop": "CardStore.at",
