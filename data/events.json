@@ -2,6 +2,26 @@
   "events": [
     {
       "art": "preis_gefallen",
+      "sku": "disc-shopify-www-cardstore-at-14746632257880",
+      "produkt": "047/078 Melmetal V Englisch Pokémon GO",
+      "shop": "CardStore.at",
+      "preis": 2.82,
+      "vorher": 3,
+      "url": "https://www.cardstore.at/products/047-078-melmetal-v-englisch-pokemon-go",
+      "zeit": "2026-12-06T00:14:59.206Z"
+    },
+    {
+      "art": "preis_gefallen",
+      "sku": "disc-shopify-www-cardstore-at-14746634092888",
+      "produkt": "058/078 Slaking V Englisch Pokémon GO",
+      "shop": "CardStore.at",
+      "preis": 2.82,
+      "vorher": 3,
+      "url": "https://www.cardstore.at/products/058-078-slaking-v-englisch-pokemon-go",
+      "zeit": "2026-12-06T00:14:59.206Z"
+    },
+    {
+      "art": "preis_gefallen",
       "sku": "jubilaeum-30",
       "produkt": "30 Jahre Pokémon — Jubiläums-Set",
       "shop": "Gate to the Games",
