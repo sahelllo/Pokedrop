@@ -2,6 +2,36 @@
   "events": [
     {
       "art": "preis_gefallen",
+      "sku": "disc-shopify-www-cardstore-at-14781136240984",
+      "produkt": "Pokémon Rayquaza Playmat / Spielmatte",
+      "shop": "CardStore.at",
+      "preis": 37,
+      "vorher": 39.31,
+      "url": "https://www.cardstore.at/products/pokemon-rayquaza-playmat-spielmatte",
+      "zeit": "2026-12-06T07:50:23.499Z"
+    },
+    {
+      "art": "preis_gefallen",
+      "sku": "disc-shopify-www-cardstore-at-14816699941208",
+      "produkt": "Pokémon Lucario Playmat / Spielmatte",
+      "shop": "CardStore.at",
+      "preis": 19,
+      "vorher": 20.16,
+      "url": "https://www.cardstore.at/products/pokemon-lucario-playmat-spielmatte",
+      "zeit": "2026-12-06T07:50:23.499Z"
+    },
+    {
+      "art": "preis_gefallen",
+      "sku": "disc-shopify-www-cardstore-at-15257336283480",
+      "produkt": "Pokémon - Mega-Entwicklung Booster (DE)",
+      "shop": "CardStore.at",
+      "preis": 7,
+      "vorher": 7.55,
+      "url": "https://www.cardstore.at/products/pokemon-mega-entwicklung-booster-de",
+      "zeit": "2026-12-06T07:50:23.499Z"
+    },
+    {
+      "art": "preis_gefallen",
       "sku": "disc-shopify-www-cardstore-at-14746632257880",
       "produkt": "047/078 Melmetal V Englisch Pokémon GO",
       "shop": "CardStore.at",
