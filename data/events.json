@@ -2,6 +2,26 @@
   "events": [
     {
       "art": "preis_gefallen",
+      "sku": "disc-shopify-www-cardstore-at-9966669005144",
+      "produkt": "Pokémon Super-Premium-Kollektion Glurak-ex (DE)",
+      "shop": "CardStore.at",
+      "preis": 69,
+      "vorher": 70,
+      "url": "https://www.cardstore.at/products/pokemon-super-premium-kollektion-glurak-ex-de-vorbestellung-04-10-2024",
+      "zeit": "2026-12-10T20:20:07.815Z"
+    },
+    {
+      "art": "preis_gefallen",
+      "sku": "disc-shopify-www-cardstore-at-14781136240984",
+      "produkt": "Pokémon Rayquaza Playmat / Spielmatte",
+      "shop": "CardStore.at",
+      "preis": 36,
+      "vorher": 37,
+      "url": "https://www.cardstore.at/products/pokemon-rayquaza-playmat-spielmatte",
+      "zeit": "2026-12-10T20:20:07.815Z"
+    },
+    {
+      "art": "preis_gefallen",
       "sku": "disc-shopify-www-cardstore-at-14781136240984",
       "produkt": "Pokémon Rayquaza Playmat / Spielmatte",
       "shop": "CardStore.at",
