@@ -2,6 +2,16 @@
   "events": [
     {
       "art": "preis_gefallen",
+      "sku": "disc-shopify-www-cardstore-at-9966669005144",
+      "produkt": "Pokémon Super-Premium-Kollektion Glurak-ex (DE)",
+      "shop": "CardStore.at",
+      "preis": 67,
+      "vorher": 68,
+      "url": "https://www.cardstore.at/products/pokemon-super-premium-kollektion-glurak-ex-de-vorbestellung-04-10-2024",
+      "zeit": "2026-12-31T19:01:15.483Z"
+    },
+    {
+      "art": "preis_gefallen",
       "sku": "disc-shopify-www-celestial-gameshop-de-11117728891147",
       "produkt": "Pokémon Plüschfigur Winter Bisasam mit Weihnachtsmütze 20 cm",
       "shop": "Celestial Gameshop",
